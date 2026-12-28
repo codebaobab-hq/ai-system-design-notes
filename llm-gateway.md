@@ -15,14 +15,14 @@ At 50 requests a second, each taking 8 seconds, about 400 are open at any moment
 ## Design
 
 ```mermaid
-flowchart LR
+flowchart TD
   T[Teams' apps] --> A[Check key and budget]
   A --> R[Choose a provider]
   R --> P1[Provider A]
   R --> P2[Provider B]
   P1 --> U[Count tokens and cost]
   P2 --> U
-  U --> T
+  U --> B[Answer goes back to the app]
 ```
 
 ## Decisions that matter

@@ -17,7 +17,7 @@ So "99% accurate" isn't the end of the project. The real question is whether you
 ## Design
 
 ```mermaid
-flowchart LR
+flowchart TD
   I[Invoice] --> O[Read text and layout]
   O --> M[Model fills in the fields]
   M --> C{Do the checks pass?}

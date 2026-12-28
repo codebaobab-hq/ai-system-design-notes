@@ -17,14 +17,15 @@ At 3,000 tokens in and 250 out for each call, that's 180 million tokens in and 1
 ## Design
 
 ```mermaid
-flowchart LR
+flowchart TD
   C[Customer] --> G{Must go to a person?}
   G -- yes --> P[Support team]
   G -- no --> S[Search help pages]
   S --> M[Model writes an answer]
-  A[Account lookup, as this customer] --> M
+  G -- no --> A[Look up their account]
+  A --> M
   M --> K{Backed by a source?}
-  K -- yes --> C
+  K -- yes --> R[Reply to the customer]
   K -- no --> P
 ```
 

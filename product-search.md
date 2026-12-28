@@ -17,7 +17,7 @@ At 100 searches a second, reranking the top 50 means scoring 5,000 pairs a secon
 ## Design
 
 ```mermaid
-flowchart LR
+flowchart TD
   Q[Search text] --> K[Keyword search]
   Q --> V[Vector search]
   K --> F[Merge by rank]

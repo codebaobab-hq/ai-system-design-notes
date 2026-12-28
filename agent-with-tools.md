@@ -17,7 +17,7 @@ Each step also sends everything before it again. Start with 3,000 tokens and add
 ## Design
 
 ```mermaid
-flowchart LR
+flowchart TD
   R[Request] --> M[Model picks the next step]
   M --> K{What kind of action?}
   K -- read --> T[Run it]

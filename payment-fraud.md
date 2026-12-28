@@ -17,7 +17,7 @@ Say the model catches 80% of fraud, and 1 in 4 of the payments it flags is reall
 ## Design
 
 ```mermaid
-flowchart LR
+flowchart TD
   P[Payment] --> F[Look up recent activity]
   F --> M[Model gives a score]
   M --> D{Rules and thresholds}
